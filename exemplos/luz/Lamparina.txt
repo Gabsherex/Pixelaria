@@ -1,0 +1,102 @@
+PXL+ 64/64 Lamparina
+K=171127 D=352039 F=652d34 M=ae5028 B=e18b36 H=ffc65a Y=ffed87 W=ffffe1 R=ff5020 O=ff910d C=62728a A=a8bbca g=ff70100b h=ff761013 i=ff931b20 j=ffb9312c k=ffd75a4d l=ffdc773d t=ff8a1c91 z=fff2a659
+Tempo 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70 70
+Barra Balanco -32 32 1:0 2:5 3:11 4:16 5:20 6:23 7:26 8:27 9:28 10:27 11:26 12:23 13:20 14:16 15:11 16:5 17:0 18:-5 19:-11 20:-16 21:-20 22:-23 23:-26 24:-27 25:-28 26:-27 27:-26 28:-23 29:-20 30:-16 31:-11 32:-5
+Barra Chama 0 5 1:2 2:4 3:4 4:2 5:1 6:2 7:2 8:1 9:1 10:3 11:4 12:4 13:1 14:0 15:1 16:2 17:2 18:2 19:3 20:4 21:3 22:0 23:0 24:1 25:3 26:3 27:2 28:2 29:3 30:2 31:0 32:0
+Barra Vento -4 4 1:-2 2:-1 3:-1 4:-1 5:-2 6:-2 7:-1 8:0 9:1 10:1 11:0 12:0 13:1 14:2 15:3 16:3 17:2 18:1 19:1 20:1 21:2 22:2 23:1 24:0 25:-1 26:-1 27:0 28:0 29:-1 30:-2 31:-3 32:-3
+Barra Luz 0 4 1:2 2:3 3:3 4:2 5:2 6:2 7:2 8:1 9:1 10:3 11:4 12:3 13:2 14:1 15:1 16:2 17:2 18:2 19:3 20:3 21:2 22:1 23:0 24:1 25:3 26:3 27:2 28:2 29:2 30:2 31:1 32:1
+Arte
+Girar 32 1 Balanco*0.01
+Se Luz 0 4
+Oval g 32 39 19 20
+Fim
+Se Luz 1 4
+Oval h 32 39 17 18
+Fim
+Se Luz 2 4
+Oval i 32 39 15 16
+Fim
+Se Luz 3 4
+Oval j 32 39 13 14
+Fim
+Se Luz 4 4
+Oval k 32 39 11 12
+Fim
+Oval g 32 39 17 19
+Oval i 32 39 13 14
+Oval K 32 1 2 3
+Oval F 32 1 1 2
+Caixa B 31 0 1 2
+Linha K 1.2 32 1 32 4
+Oval K 32 5 2 3
+Oval F 32 5 1 2
+Caixa B 31 4 1 2
+Linha K 1.2 32 5 32 8
+Oval K 32 9 2 3
+Oval F 32 9 1 2
+Caixa B 31 8 1 2
+Linha K 1.2 32 9 32 12
+Oval K 32 13 2 3
+Oval F 32 13 1 2
+Caixa B 31 12 1 2
+Linha K 1.2 32 13 32 16
+Oval K 32 20 5 6
+Oval B 32 20 4 5
+Oval D 32 21 3 4
+Linha H 1 30 16 33 16
+Caixa K 28 19 8 5
+Caixa M 29 20 6 3
+Caixa H 30 20 3 1
+Forma D K 2 M21 30 L25 26 L27 23 H37 L39 26 L43 30 Z
+Forma M - 0 M22 29 L29 24 H33 L30 29Z
+Forma B - 0 M24 29 L29 25 H31 L27 29Z
+Linha C 1.4 36 25 39 28
+Caixa K 26 22 12 3
+Caixa B 27 22 10 1
+Caixa H 28 22 4 1
+Caixa t 23 31 18 18
+Oval l 32 41 9 10
+Oval k 32 41 7 8
+Caixa z 25 32 2 13
+Caixa z 36 33 1 11
+Forma O R 1 M32 46 Q24 45 29 36 L30 39 Q33 36 {Vento+32} {Chama*-1+34} Q39 42 35 44Z
+Forma Y - 0 M32 46 Q27 44 31 39 L31 41 Q34 38 {Vento*0.5+33} {Chama*-0.6+36} Q38 45 32 46
+Oval W 32 43 2 3
+Caixa D 31 45 2 3
+Forma B F 1 M27 49 L29 46 H35 L37 49Z
+Caixa Y 29 46 6 1
+Forma D K 1.6 M23 31 L25 32 L26 48 L23 50 L21 32Z
+Linha M 1.4 24 33 25 47
+Linha B 1 24 34 25 42
+Linha C 1 22 33 23 45
+Caixa K 21 46 5 5
+Caixa M 22 47 3 2
+Caixa H 22 47 1 1
+Linha Y 1 26 34 26 37
+Espelho 64
+Forma D K 1.6 M23 31 L25 32 L26 48 L23 50 L21 32Z
+Linha M 1.4 24 33 25 47
+Linha B 1 24 34 25 42
+Linha C 1 22 33 23 45
+Caixa K 21 46 5 5
+Caixa M 22 47 3 2
+Caixa H 22 47 1 1
+Linha Y 1 26 34 26 37
+Fim
+Caixa K 19 29 26 4
+Caixa M 20 30 24 2
+Caixa B 21 30 20 1
+Caixa Y 23 30 6 1
+Caixa F 38 31 5 1
+Forma D K 2 M21 50 L43 50 L40 54 H24Z
+Caixa M 23 50 18 2
+Caixa H 25 50 13 1
+Caixa K 20 48 24 3
+Caixa B 21 49 22 1
+Caixa Y 23 49 8 1
+Caixa C 26 53 4 1
+Oval K 32 55 3 2
+Caixa M 31 54 2 2
+Fim
+Caixa K 28 0 8 2
+Caixa B 30 0 4 1
