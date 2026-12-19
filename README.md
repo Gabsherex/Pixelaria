@@ -29,6 +29,26 @@ O navegador mantém um rascunho local. Baixe o TXT antes de trocar de projeto pa
 
 **A qualidade visual tem prioridade sobre a economia de código.** Estas orientações valem para artistas e IAs que criam ou revisam projetos no Pixelaria.
 
+### O que evitar e o que fazer
+
+| Evite usar esta pose como modelo de corrida | Use esta referência para estudar a diagonal |
+| :---: | :---: |
+| ![Garoto correndo de costas na diagonal, com o braço esticado para a esquerda](docs/arte/garoto.gif) | ![Tilly caminhando na mesma diagonal, com sobreposição entre cabelo, ombro e tronco](docs/arte/tilly.gif) |
+| **Garoto · corrida** | **Tilly · caminhada** |
+
+Observe o braço à esquerda. No garoto, ele se estende quase na horizontal enquanto as costas continuam voltadas para a câmera. Por um instante, o gesto parece um soco lateral. Em Tilly, a manga, o cabelo e o tronco se sobrepõem e ajudam a mostrar para onde ela vai. Compare **a direção e o volume** das poses. Para o ritmo de corrida, consulte Kaito na galeria.
+
+| O que evitar | O que fazer |
+| --- | --- |
+| Deixar círculos e cilindros visíveis como cabeça, braços e pernas genéricos. | Use essas formas no esboço. Desenhe o perfil do rosto, a dobra do cotovelo e a passagem da manga para o braço. |
+| Mover o punho de lado com o ombro parado. | Na corrida do garoto, dobre o cotovelo, traga a mão para perto do corpo e gire os ombros em oposição ao quadril. |
+| Repetir a vista de costas nas diagonais e mudar só a posição dos pés. | Mostre mais do ombro próximo e esconda parte do braço distante atrás do tronco. Confira se o boné, os suspensórios e as botas indicam a mesma direção. |
+| Abrir e fechar as pernas sob um tronco rígido. | Desenhe o contato, a absorção do peso, o impulso e a fase aérea. Acompanhe a altura do quadril e a flexão do joelho em cada fase. |
+
+**Antes de produzir as oito direções**, revise um ciclo de perfil e outro em diagonal no tamanho de jogo. Cubra os detalhes internos com uma cor só. Se a silhueta parecer um soco em vez de uma passada, redesenhe a pose antes de multiplicá-la.
+
+### Como construir as poses
+
 1. **Estude uma referência da galeria antes de desenhar.** Observe a transferência de peso nos golpes de Kaito, a mudança de silhueta nas oito direções de Tilly, o movimento da barba do Papai Noel ou as expressões de Baltazar. Escolha o exemplo mais próximo do seu desafio.
 2. **Desenhe uma silhueta reconhecível.** Use círculos, cilindros e outras formas simples como esboço. Redesenhe os contornos pixel por pixel onde for preciso para dar identidade ao rosto, às mãos, à roupa e à postura. Evite que o personagem acabado pareça um boneco de peças geométricas.
 3. **Construa volume com luz e cor.** Defina a direção da luz e agrupe os pixels em áreas claras e escuras que acompanhem a anatomia e as dobras do tecido. Preserve a leitura dos detalhes na resolução original.
